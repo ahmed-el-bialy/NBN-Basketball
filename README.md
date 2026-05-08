@@ -15,6 +15,20 @@
 
 ---
 
+## 📱 Demo Video
+
+<div align="center">
+
+### 🎬 Watch Sky-Cast in Action
+
+**[🔗 Watch on YouTube Shorts](https://youtube.com/shorts/xJaE0pxSpAQ?si=8lF-9tGR68cHibaL)**
+
+*A quick showcase of the app's UI and features.*
+
+</div>
+
+---
+
 ## 🎯 Overview
 
 **NBN Basketball** is a clean and intuitive basketball score counter app built with Flutter. Designed for coaches, players, and fans who need a fast, reliable way to track points during pickup games, practice sessions, or friendly matches. Features a professional dark theme, real-time score updates, and last-point tracking.
