@@ -43,6 +43,8 @@ dependencies:
   flutter_native_splash: ^2.4.7
   # A package which simplifies the task of updating your Flutter app's launcher icon.
   flutter_launcher_icons: ^0.14.4
+  # Helps you to change or rename your flutter project BundleId and AppName for Ios, Android, macOS and Linux platforms
+  rename: ^3.1.0
 
 dev_dependencies:
   flutter_test:
